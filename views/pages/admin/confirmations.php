@@ -49,7 +49,7 @@ $noShow = (int) config('points.no_show');
                     <span class="forecast__icon"><?= icon('chef') ?></span>
                     <div>
                         <span class="forecast__value">Prepare cerca de <strong><span data-forecast><?= (int) $forecast['portions'] ?></span> porções</strong></span>
-                        <span class="forecast__basis">Baseado no <?= e($forecast['basis']) ?></span>
+                        <span class="forecast__basis"><?= e(mb_strtoupper(mb_substr($forecast['basis'], 0, 1)) . mb_substr($forecast['basis'], 1)) ?></span>
                     </div>
                 </div>
             <?php elseif ($menu && $menu['prepared_portions'] === null): ?>
